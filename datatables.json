@@ -1,0 +1,18 @@
+{
+    "js": [
+        "js/cardView.bootstrap6.js",
+        "js/cardView.bootstrap6.min.js",
+        "js/cardView.bootstrap6.min.mjs",
+        "js/cardView.bootstrap6.mjs"
+    ],
+    "css": [
+        "css/cardView.bootstrap6.css",
+        "css/cardView.bootstrap6.min.css"
+    ],
+    "types": [
+        "types/cardView.bootstrap6.d.ts"
+    ],
+    "src-repo": "http://github.com/DataTables/CardView",
+    "last-tag": "1.1.2",
+    "last-sync": "bc87ff9e50fc58504bc993bff4514fd82753bf98"
+}

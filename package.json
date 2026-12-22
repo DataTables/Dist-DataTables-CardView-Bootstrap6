@@ -1,0 +1,55 @@
+{
+    "name": "datatables.net-cardview-bs6",
+    "description": "CardView for DataTables with styling for [Bootstrap 6](https://getbootstrap.com/)",
+    "main": "./js/cardView.bootstrap6.js",
+    "module": "./js/cardView.bootstrap6.mjs",
+    "style": "./css/cardView.bootstrap6.css",
+    "types": "./types/cardView.bootstrap6.d.ts",
+    "version": "1.1.2",
+    "files": [
+        "js",
+        "css",
+        "types"
+    ],
+    "keywords": [
+        "Cards",
+        "Responsive",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "table",
+        "filter",
+        "sort"
+    ],
+    "dependencies": {
+        "datatables.net-cardview": "1.1.2",
+        "datatables.net-bs6": "^3.1"
+    },
+    "author": {
+        "name": "SpryMedia Ltd",
+        "url": "http://datatables.net"
+    },
+    "homepage": "https://datatables.net",
+    "bugs": "https://datatables.net/forums",
+    "license": "SEE LICENSE IN License.txt",
+    "exports": {
+        ".": {
+            "types": "./types/cardView.bootstrap6.d.ts",
+            "style": "./css/cardView.bootstrap6.css",
+            "import": "./js/cardView.bootstrap6.mjs",
+            "require": "./js/cardView.bootstrap6.js",
+            "default": "./js/cardView.bootstrap6.mjs"
+        },
+        "./js/*": "./js/*",
+        "./css": {
+            "types": "./types/css.d.ts",
+            "default": "./css/cardView.bootstrap6.css"
+        },
+        "./css/*": {
+            "types": "./types/css.d.ts",
+            "default": "./css/*"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true
+}

@@ -1,0 +1,31 @@
+{
+    "name": "datatables.net/datatables.net-cardview-bs6",
+    "description": "CardView for DataTables with styling for Bootstrap 6",
+    "support": {
+        "forum": "https://datatables.net/forums"
+    },
+    "homepage": "https://www.datatables.net/",
+    "authors": [
+        {
+            "name": "SpryMedia",
+            "homepage": "https://datatables.net"
+        }
+    ],
+    "license": [
+        "proprietary"
+    ],
+    "prefer-stable": true,
+    "minimum-stability": "dev",
+    "keywords": [
+        "Cards",
+        "Responsive",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "table"
+    ],
+    "require": {
+        "datatables.net/datatables.net-cardview": "1.1.2",
+        "datatables.net/datatables.net-bs6": "^3.1"
+    }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+    <metadata>
+        <version>1.1.2</version>
+        <id>datatables.net-cardview-bs6</id>
+        <description>This is CardView for DataTables with styling for [Bootstrap 6](https://getbootstrap.com/)</description>
+        <authors>SpryMedia Ltd</authors>
+        <projectUrl>https://datatables.net</projectUrl>
+        <license type="file">License.txt</license>
+        <tags>Cards  Responsive  Bootstrap  Bootstrap 6  Datatables table</tags>
+        <dependencies>
+            <dependency id="datatables.net-cardview" version="1.1.2"/>
+            <dependency id="datatables.net-bs6" version="[3.1.0, 4.0.0)"/>
+        </dependencies>
+        <contentFiles>
+            <files include="**/*" buildAction="Content"/>
+        </contentFiles>
+        <readme>Readme.md</readme>
+    </metadata>
+    <files>
+        <file src="Readme.md" target=""/>
+        <file src="js/cardView.bootstrap6.js" target="content\Scripts"/>
+        <file src="js/cardView.bootstrap6.js" target="contentFiles\any\any\wwwroot\js"/>
+        <file src="js/cardView.bootstrap6.min.js" target="content\Scripts"/>
+        <file src="js/cardView.bootstrap6.min.js" target="contentFiles\any\any\wwwroot\js"/>
+        <file src="js/cardView.bootstrap6.min.mjs" target="content\Scripts"/>
+        <file src="js/cardView.bootstrap6.min.mjs" target="contentFiles\any\any\wwwroot\js"/>
+        <file src="js/cardView.bootstrap6.mjs" target="content\Scripts"/>
+        <file src="js/cardView.bootstrap6.mjs" target="contentFiles\any\any\wwwroot\js"/>
+        <file src="css/cardView.bootstrap6.css" target="content\Content"/>
+        <file src="css/cardView.bootstrap6.css" target="contentFiles\any\any\wwwroot\css"/>
+        <file src="css/cardView.bootstrap6.min.css" target="content\Content"/>
+        <file src="css/cardView.bootstrap6.min.css" target="contentFiles\any\any\wwwroot\css"/>
+    </files>
+</package>
