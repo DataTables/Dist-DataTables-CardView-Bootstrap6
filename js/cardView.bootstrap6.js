@@ -5,7 +5,7 @@
 (function(factory){
 	if (typeof define === 'function' && define.amd) {
 		// AMD
-		define(['datatables.net-bs6', 'datatables.net-cardview'], function (dt) {
+		define(['datatables.net-bs', 'datatables.net-cardview'], function (dt) {
 			return factory(window, document, dt);
 		});
 	}
@@ -20,7 +20,7 @@
 				
 				var DataTable = root.DataTable ?
 					root.DataTable :
-					require('datatables.net-bs6')(root);
+					require('datatables.net-bs')(root);
 
 				if (! root.DataTable.CardView) {
 					require('datatables.net-cardview')(root);
@@ -32,7 +32,7 @@
 		else {
 			var DataTable = window.DataTable ?
 				window.DataTable :
-				require('datatables.net-bs6');
+				require('datatables.net-bs');
 
 			if (! window.DataTable.CardView) {
 				require('datatables.net-cardview');

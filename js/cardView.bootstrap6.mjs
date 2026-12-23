@@ -2,7 +2,7 @@
  * Copyright (c) SpryMedia Ltd - https://datatables.net/license/plus
  */
 
-import DataTable from 'datatables.net-bs6';
+import DataTable from 'datatables.net-bs';
 import CardView from 'datatables.net-cardview';
 
 
